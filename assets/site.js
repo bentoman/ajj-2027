@@ -3,8 +3,7 @@ const navItems = [
   ['Home', 'index.html'],
   ['Call for Papers', 'cfp.html'],
   ['Theme', 'theme.html'],
-  ['Awards', 'awards.html'],
-  ['Venue &amp; Travel', 'practical.html']
+  ['Awards', 'awards.html']
 ];
 
 const current = (
@@ -72,7 +71,6 @@ document.querySelectorAll('[data-footer]').forEach(footer => {
         <a href="theme.html">Conference theme</a>
         <a href="cfp.html">Call for Papers</a>
         <a href="awards.html">Presentation Awards</a>
-        <a href="practical.html">Venue &amp; Travel</a>
         <a href="https://www.ajj-online.net/">
           Official AJJ website
         </a>
