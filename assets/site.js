@@ -4,7 +4,7 @@ const navItems = [
   ['Call for Papers', 'cfp.html'],
   ['Theme', 'theme.html'],
   ['Awards', 'awards.html'],
-  ['Practical', 'practical.html']
+  ['Venue &amp; Travel', 'practical.html']
 ];
 
 const current = (
@@ -35,12 +35,6 @@ document.querySelectorAll('[data-header]').forEach(header => {
             ${label}
           </a>
         `).join('')}
-
-        <a class="nav-cta"
-          href="registration.html"${current === 'registration.html'
-            ? ' aria-current="page"' : ''}>
-          Registration
-        </a>
 
       </nav>
     </div>
@@ -78,8 +72,7 @@ document.querySelectorAll('[data-footer]').forEach(footer => {
         <a href="theme.html">Conference theme</a>
         <a href="cfp.html">Call for Papers</a>
         <a href="awards.html">Presentation Awards</a>
-        <a href="registration.html">Registration</a>
-        <a href="practical.html">Practical information</a>
+        <a href="practical.html">Venue &amp; Travel</a>
         <a href="https://www.ajj-online.net/">
           Official AJJ website
         </a>
