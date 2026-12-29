@@ -59,7 +59,7 @@ document.querySelectorAll('[data-footer]').forEach(footer => {
         <p><strong>AJJ 2027 · Shifting Borders</strong></p>
 
         <p>
-          12–13 June 2027 · Nanzan University, Nagoya
+          12–13 June 2027 · Nanzan University, Nagoya · Onsite only
         </p>
 
         <p class="footer-note">
